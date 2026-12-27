@@ -3,7 +3,7 @@
 ## 📌 About This Repository
 
 This repository contains the projects and assignments completed
-as part of my Data Analytics Internship at PMIS.
+as part of my Internship at PMIS[INFOSYS]
 
 The assignments focus on analyzing real-world datasets using
 Python, NumPy, Pandas, and Matplotlib.
