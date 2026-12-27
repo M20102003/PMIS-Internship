@@ -168,4 +168,4 @@ https://github.com/M20102003
 ---
 
 ⭐ This repository documents my hands-on learning
-and project work during my PMIS Data Analytics Internship.
+and project work during my PMIS Internship.
