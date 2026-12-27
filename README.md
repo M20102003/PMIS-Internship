@@ -124,7 +124,7 @@ PMIS-Internship/
 │
 ├── NYC-Airbnb-Analysis/
 │
-├── Assignment-4-Video-Game-Sales/
+├── Video-Game-Sales/
 │
 └── README.md
 
